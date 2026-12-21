@@ -1,0 +1,15 @@
+# Competition data (never push; GitHub 100MB limit)
+*.zip
+*.csv
+data/
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Large generated artifacts
+*.parquet
+*.pkl
+*.joblib
